@@ -1,0 +1,34 @@
+{
+  "workers": 2,
+  "trigger_days": 60,
+  "context_chars": 10000,
+  "per_source_chars": 2200,
+  "stored_page_chars": 12000,
+  "cache_hours": 72,
+  "max_site_pages": 14,
+  "min_words": 240,
+  "max_words": 335,
+  "max_rewrites": 2,
+  "sign_off": "Best regards,\n\n[Your Name]",
+  "greeting_casual": "Hi {first},",
+  "greeting_formal": "Dear Sir,",
+  "positioning_options": [
+    "Marketing Leader",
+    "Growth Marketing Leader"
+  ],
+  "subject_template": "Kind Attn: {recipient} – [Your Name] Profile | {positioning} | [Experience] | [Location].",
+  "subject_regex": "^Kind Attn: .+ – \\[Your Name\\] Profile \\| (Marketing Leader|Growth Marketing Leader) \\| \\[Experience\\] \\| \\[Location\\]\\.$",
+  "closing_markers": [
+    "full-time, part-time or fractional",
+    "one on one"
+  ],
+  "banned_phrases": [
+    "hope this email finds you well",
+    "leverage ai",
+    "improve digital marketing",
+    "create more content",
+    "strengthen brand awareness",
+    "one-pager",
+    "free audit"
+  ]
+}

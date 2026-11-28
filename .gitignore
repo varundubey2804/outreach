@@ -1,0 +1,10 @@
+.env
+.venv/
+venv/
+__pycache__/
+cache/
+output/
+companies.txt
+contacted.txt
+discovered.txt
+*.py[cod]

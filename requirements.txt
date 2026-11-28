@@ -1,0 +1,7 @@
+openai>=1.40
+requests
+feedparser
+trafilatura
+python-dateutil
+python-dotenv
+ddgs
